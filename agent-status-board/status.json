@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T14:22:28+08:00",
+  "updated_at": "2026-11-24T09:30:00+08:00",
   "agents": [
     {
       "id": "langlang",
@@ -8,25 +8,25 @@
       "task": "Standing Brief + 隊列規則已鎖定；粵語講書畫面計劃 v1 等 Aden REVIEW",
       "lastActive": "2026-11-19T17:35:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
           0,
-          1,
+          0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
-        "activeDays": 1,
+        "completedTotal": 0,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 2
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "mech",
@@ -35,7 +35,7 @@
       "task": "待命",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
@@ -53,7 +53,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "abu",
@@ -62,25 +62,25 @@
       "task": "11/18 Carousell 數學補習 scan 已交（Aden #89／443；等 bump／加相 CONFIRM）",
       "lastActive": "2026-11-18T08:52:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
-          1,
+          0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
-        "activeDays": 1,
+        "completedTotal": 0,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "aying",
@@ -89,34 +89,7 @@
       "task": "11/20 opener research NOTES 已交（T1 QA／later R5+）",
       "lastActive": "2026-11-20T09:25:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
-        "completedByDay": [
-          1,
-          1,
-          2,
-          1,
-          1,
-          0,
-          0
-        ],
-        "completedTotal": 6,
-        "activeDays": 5,
-        "workingMinutes": 0
-      },
-      "month": {
-        "monthStart": "2026-11-01",
-        "completedTotal": 9
-      },
-      "updated_at": "2026-11-20T14:22:28+08:00"
-    },
-    {
-      "id": "atom",
-      "name": "阿TOM",
-      "status": "working",
-      "task": "Status Board 14:00 HKT sync",
-      "lastActive": "2026-11-20T14:22:28+08:00",
-      "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
@@ -127,14 +100,41 @@
           0
         ],
         "completedTotal": 0,
-        "activeDays": 5,
-        "workingMinutes": 41
+        "activeDays": 0,
+        "workingMinutes": 0
+      },
+      "month": {
+        "monthStart": "2026-11-01",
+        "completedTotal": 9
+      },
+      "updated_at": "2026-11-24T09:30:00+08:00"
+    },
+    {
+      "id": "atom",
+      "name": "阿TOM",
+      "status": "working",
+      "task": "Status Board 9:00 HKT sync",
+      "lastActive": "2026-11-24T09:30:00+08:00",
+      "week": {
+        "weekStart": "2026-11-23",
+        "completedByDay": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "completedTotal": 0,
+        "activeDays": 0,
+        "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "aqing",
@@ -143,25 +143,25 @@
       "task": "11/20 7am YT review 已交；R4-C3 已上架並已補 pin；C2 今晚 21:00 48h lock；R4-T 今晚 21:00；Related Long 已公開；R5 11/22–26 已排期",
       "lastActive": "2026-11-20T07:21:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
-          1,
-          1,
-          2,
-          3,
-          1,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0
         ],
-        "completedTotal": 8,
-        "activeDays": 5,
+        "completedTotal": 0,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 14
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "ashu",
@@ -170,25 +170,25 @@
       "task": "Hook H1–H3 畫面已鎖定並已入 pack；第一章畫面計劃仍等 Aden ✓／✕／改寫（未重剪／未上傳）",
       "lastActive": "2026-11-20T12:37:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
           0,
-          1,
-          1,
+          0,
+          0,
           0,
           0
         ],
-        "completedTotal": 2,
-        "activeDays": 2,
+        "completedTotal": 0,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 2
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "adai",
@@ -197,7 +197,7 @@
       "task": "待命",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
@@ -215,7 +215,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "fund",
@@ -224,25 +224,25 @@
       "task": "11/19 paper trade 已記：冇訊號持幣；11/20 早市簡報未見；等今晚 paper trade",
       "lastActive": "2026-11-19T22:41:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
-          1,
-          1,
-          1,
-          1,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
         ],
-        "completedTotal": 4,
-        "activeDays": 4,
+        "completedTotal": 0,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 9
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "shixiong",
@@ -251,7 +251,7 @@
       "task": "Standby - bored",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
@@ -269,7 +269,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     },
     {
       "id": "hongzai",
@@ -278,7 +278,7 @@
       "task": "午間 percent-profit MCQ 已開題",
       "lastActive": "2026-11-16T12:09:00+08:00",
       "week": {
-        "weekStart": "2026-11-16",
+        "weekStart": "2026-11-23",
         "completedByDay": [
           0,
           0,
@@ -289,14 +289,14 @@
           0
         ],
         "completedTotal": 0,
-        "activeDays": 1,
+        "activeDays": 0,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
         "completedTotal": 3
       },
-      "updated_at": "2026-11-20T14:22:28+08:00"
+      "updated_at": "2026-11-24T09:30:00+08:00"
     }
   ]
 }
