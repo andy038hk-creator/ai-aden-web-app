@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-27T09:28:42+08:00",
+  "updated_at": "2026-11-27T14:28:29+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "working",
-      "task": "協調今日交件：R6 五條 v1 等 batch CONFIRM；《致富心態》Ch2 typography v1b 已清 DRAFT 水印",
+      "task": "協調今日交件：R6 五條 v1 仍等 batch CONFIRM；《致富心態》Ch3 REVIEW pack 已交、Ch2 typography v1b 仍等再看",
       "lastActive": "2026-11-27T09:18:00+08:00",
       "week": {
         "weekStart": "2026-11-23",
@@ -26,7 +26,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 2
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "mech",
@@ -53,7 +53,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "abu",
@@ -80,7 +80,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "aying",
@@ -107,14 +107,14 @@
         "monthStart": "2026-11-01",
         "completedTotal": 15
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "atom",
       "name": "阿TOM",
       "status": "working",
-      "task": "Status Board 9:00 HKT sync",
-      "lastActive": "2026-11-27T09:28:42+08:00",
+      "task": "Status Board 14:00 HKT sync",
+      "lastActive": "2026-11-27T14:28:29+08:00",
       "week": {
         "weekStart": "2026-11-23",
         "completedByDay": [
@@ -134,14 +134,14 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "aqing",
       "name": "阿靚",
       "status": "completed",
       "task": "R6 五條 Mode A v1 已組好，等 weekly batch CONFIRM（未上架）；R5 slate 已出完，今晚起 cadence gap",
-      "lastActive": "2026-11-27T08:18:00+08:00",
+      "lastActive": "2026-11-27T10:17:54+08:00",
       "week": {
         "weekStart": "2026-11-23",
         "completedByDay": [
@@ -161,14 +161,14 @@
         "monthStart": "2026-11-01",
         "completedTotal": 17
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "ashu",
       "name": "阿書",
       "status": "completed",
-      "task": "《致富心態》Ch2 typography v1b 已清 2.5／2.12 DRAFT 水印（等 Aden 再看；未上傳）",
-      "lastActive": "2026-11-27T09:13:00+08:00",
+      "task": "《致富心態》Ch3 畫面計劃＋免費 B-roll REVIEW pack 已交（等 Aden 揀鏡；Ch2 typography v1b 仍等再看；未開剪／未上傳）",
+      "lastActive": "2026-11-27T13:49:22+08:00",
       "week": {
         "weekStart": "2026-11-23",
         "completedByDay": [
@@ -176,19 +176,19 @@
           0,
           0,
           1,
-          1,
+          2,
           0,
           0
         ],
-        "completedTotal": 3,
+        "completedTotal": 4,
         "activeDays": 3,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-11-01",
-        "completedTotal": 5
+        "completedTotal": 6
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "adai",
@@ -215,7 +215,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "fund",
@@ -242,7 +242,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 12
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "shixiong",
@@ -269,7 +269,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     },
     {
       "id": "hongzai",
@@ -296,7 +296,7 @@
         "monthStart": "2026-11-01",
         "completedTotal": 3
       },
-      "updated_at": "2026-11-27T09:28:42+08:00"
+      "updated_at": "2026-11-27T14:28:29+08:00"
     }
   ]
 }
