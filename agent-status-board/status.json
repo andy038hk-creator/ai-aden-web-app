@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-01T09:26:39+08:00",
+  "updated_at": "2026-12-02T09:20:39+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "working",
-      "task": "協調中：R6-C1／C2 已上架（已補 pin）；C1 今晚 21:00 48h lock、C3 今晚 21:00 上架；《致富心態》Ch3 REVIEW 仍等 Aden 揀鏡、Ch2 typography v1b 仍等再看",
-      "lastActive": "2026-11-29T15:09:00+08:00",
+      "task": "協調中：致富心態 Ch3 v2 REVIEW 已剪、Ch4 畫面計劃 REVIEW 已交（等 Aden 批方向）；R6-C1 已 48h lock（非 SCALE）、C3 已上架但未補 pin；R6-T 今晚 21:00；R7 五條已排 12/04–08",
+      "lastActive": "2026-12-02T09:10:00+08:00",
       "week": {
         "weekStart": "2026-11-30",
         "completedByDay": [
           0,
-          0,
-          0,
+          2,
+          1,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 0,
-        "activeDays": 0,
+        "completedTotal": 3,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 0
+        "completedTotal": 3
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "mech",
@@ -53,34 +53,34 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "abu",
       "name": "阿補",
-      "status": "idle",
-      "task": "待命",
-      "lastActive": "2026-11-18T08:52:00+08:00",
+      "status": "completed",
+      "task": "今日 Carousell 數學補習 scan 已交（Aden listing 未入頭 143；11/18 仲係 #89）",
+      "lastActive": "2026-12-02T08:53:00+08:00",
       "week": {
         "weekStart": "2026-11-30",
         "completedByDay": [
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 0,
-        "activeDays": 0,
+        "completedTotal": 1,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 0
+        "completedTotal": 1
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "aying",
@@ -107,14 +107,14 @@
         "monthStart": "2026-12-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "atom",
       "name": "阿TOM",
       "status": "working",
       "task": "Status Board 9:00 HKT sync",
-      "lastActive": "2026-12-01T09:26:39+08:00",
+      "lastActive": "2026-12-02T09:20:39+08:00",
       "week": {
         "weekStart": "2026-11-30",
         "completedByDay": [
@@ -127,47 +127,47 @@
           0
         ],
         "completedTotal": 0,
-        "activeDays": 1,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "aqing",
       "name": "阿靚",
       "status": "completed",
-      "task": "今日 7am YT review 已交：R6-C1／C2 已上架並已補 pin；C1 今晚 21:00 48h lock；C3 今晚 21:00；R6-T／E 12/02–03 已排期",
-      "lastActive": "2026-12-01T07:11:00+08:00",
+      "task": "今日 7am YT review 已交：R6-C1 已 48h lock（Stayed 12.8%，非 SCALE）；C3 已上架但 pin 未補；C2 今晚 21:00 48h lock；R6-T 今晚 21:00；R7 五條已排 12/04–08",
+      "lastActive": "2026-12-02T07:29:00+08:00",
       "week": {
         "weekStart": "2026-11-30",
         "completedByDay": [
           0,
+          2,
           1,
-          0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
-        "activeDays": 1,
+        "completedTotal": 3,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 1
+        "completedTotal": 3
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "ashu",
       "name": "阿書",
-      "status": "completed",
-      "task": "《致富心態》Ch3 畫面計劃＋免費 B-roll 已交（round2／阿影補鏡 11/29）；等 Aden 揀鏡；Ch2 typography v1b 仍等再看；未開剪／未上傳",
+      "status": "idle",
+      "task": "待命（跟朗朗學《致富心態》Ch4 製作模式；Ch4 畫面計劃仍等 Aden 批；未開剪）",
       "lastActive": "2026-11-29T14:51:00+08:00",
       "week": {
         "weekStart": "2026-11-30",
@@ -188,7 +188,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "adai",
@@ -215,34 +215,34 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "fund",
       "name": "Fund 佬",
       "status": "completed",
-      "task": "11/30 paper trade 已記：有觀察訊號（VOO）但無券商價、未模擬開倉；等今晚 paper trade",
-      "lastActive": "2026-11-30T22:36:00+08:00",
+      "task": "12/01 paper trade 已記：冇訊號持幣；等今晚 paper trade",
+      "lastActive": "2026-12-01T22:36:00+08:00",
       "week": {
         "weekStart": "2026-11-30",
         "completedByDay": [
           1,
-          0,
+          1,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
-        "activeDays": 1,
+        "completedTotal": 2,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 0
+        "completedTotal": 1
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "shixiong",
@@ -269,7 +269,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     },
     {
       "id": "hongzai",
@@ -296,7 +296,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-01T09:26:39+08:00"
+      "updated_at": "2026-12-02T09:20:39+08:00"
     }
   ]
 }
