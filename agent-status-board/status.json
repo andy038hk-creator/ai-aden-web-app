@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-08T09:30:31+08:00",
+  "updated_at": "2026-12-08T14:21:00+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "working",
-      "task": "協調中：致富 Close／重溫 v2 REVIEW 已交（typography 修訂已入）；Ch4 v1 REVIEW 已於 12/04 交；R8 進行中（C1／C2 v1 已組、C1／C2 pack 已交）等 weekly batch CONFIRM；R7-C3 今晚 21:00；4.1／4.2 示意圖仍待交",
-      "lastActive": "2026-12-08T08:53:00+08:00",
+      "task": "協調中：致富全書 FULL v1 REVIEW 已交（11:36，Ch1–Ch4＋Close）；FULL v2 接合 QA 進行中；Channel branding options 已交（10:39，未揀名）；R8 #6–#10 已於 13:47 排程 12/09–12/13 21:00（Aden batch CONFIRM）；R7-C3 今晚 21:00",
+      "lastActive": "2026-12-08T14:18:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
           0,
-          1,
+          2,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
+        "completedTotal": 2,
         "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 6
+        "completedTotal": 7
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "mech",
@@ -53,7 +53,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "abu",
@@ -80,41 +80,42 @@
         "monthStart": "2026-12-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "aying",
       "name": "阿影",
-      "status": "working",
-      "task": "12/08 opener research 進行中；今早已交 R8-C1 同 R8-C2 visual pack；R8-E2／C3／E3 pack 未交；未開剪／未上傳",
-      "lastActive": "2026-12-08T09:18:00+08:00",
+      "status": "completed",
+      "task": "12/08 opener research NOTES 已交（~09:33）；R8-C1／C2／E2／C3／E3 visual pack 已交（E2 ~09:36、C3 ~10:00、E3 ~10:16）；未開剪／未上傳",
+      "lastActive": "2026-12-08T10:16:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
           0,
-          2,
+          6,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 2,
+        "completedTotal": 6,
         "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 7
+        "completedTotal": 11
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00",
+      "lastCompleted": "2026-12-08T10:16:00+08:00"
     },
     {
       "id": "atom",
       "name": "阿TOM",
       "status": "working",
-      "task": "Status Board 09:00 HKT sync",
-      "lastActive": "2026-12-08T09:30:31+08:00",
+      "task": "Status Board 14:00 HKT sync",
+      "lastActive": "2026-12-08T14:21:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
@@ -134,35 +135,35 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "aqing",
       "name": "阿靚",
       "status": "completed",
-      "task": "今日 7am YT review 已交：R6-T／E、R7-C1／E1 已 48h（皆非 SCALE）；R7-C2 今晚 21:00 lock、R7-C3 今晚 21:00；R8-C1／C2 v1 已組、slate v1 + #7–#10 Chris VO 已出，等 weekly batch CONFIRM",
-      "lastActive": "2026-12-08T09:24:00+08:00",
-      "lastCompleted": "2026-12-08T09:24:00+08:00",
+      "task": "R8 五條已組（E2 v1 ~09:41、C3 v1 ~10:56、C1／C2／E2 v2 caption colour fix ~11:18、E3 v1 ~11:25）並於 13:47 排程 12/09–12/13 21:00（Aden batch CONFIRM）；今日 7am review 已交",
+      "lastActive": "2026-12-08T13:47:00+08:00",
+      "lastCompleted": "2026-12-08T13:47:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
           0,
-          3,
+          6,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 3,
+        "completedTotal": 6,
         "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 8
+        "completedTotal": 11
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "ashu",
@@ -189,7 +190,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "adai",
@@ -216,7 +217,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "fund",
@@ -244,7 +245,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 5
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "shixiong",
@@ -271,7 +272,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     },
     {
       "id": "hongzai",
@@ -298,7 +299,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-08T09:30:31+08:00"
+      "updated_at": "2026-12-08T14:21:00+08:00"
     }
   ]
 }
