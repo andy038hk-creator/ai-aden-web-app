@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09T09:25:00+08:00",
+  "updated_at": "2026-12-09T14:25:00+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "completed",
-      "task": "致富全書 FULL v2 REVIEW 已交（12/08 ~15:06，修正 Ch1→Ch2 接位「留喺場上 ≠ 賺到」字卡重複，等 Aden REVIEW）；Channel branding options 未揀名；R8 #6–#10 已排程 12/09–12/13 21:00",
-      "lastActive": "2026-12-08T15:06:00+08:00",
+      "task": "致富全書 FULL v2 REVIEW 已交（12/08 ~15:06，修正 Ch1→Ch2 接位「留喺場上 ≠ 賺到」字卡重複，等 Aden REVIEW）；包裝 DRAFT 12/09 10:02 更新：Channel 已定「講書角落」@gongsyucorner（12/08 已開好並發布 branding）；R8 #6–#10 已排程 12/09–12/13 21:00",
+      "lastActive": "2026-12-09T10:02:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
@@ -26,7 +26,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 8
       },
-      "updated_at": "2026-12-09T09:25:00+08:00",
+      "updated_at": "2026-12-09T14:25:00+08:00",
       "lastCompleted": "2026-12-08T15:06:00+08:00"
     },
     {
@@ -54,7 +54,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "abu",
@@ -81,7 +81,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "aying",
@@ -108,15 +108,15 @@
         "monthStart": "2026-12-01",
         "completedTotal": 12
       },
-      "updated_at": "2026-12-09T09:25:00+08:00",
+      "updated_at": "2026-12-09T14:25:00+08:00",
       "lastCompleted": "2026-12-09T09:17:00+08:00"
     },
     {
       "id": "atom",
       "name": "阿TOM",
       "status": "working",
-      "task": "Status Board 09:00 HKT sync",
-      "lastActive": "2026-12-09T09:25:00+08:00",
+      "task": "Status Board 14:00 HKT sync",
+      "lastActive": "2026-12-09T14:25:00+08:00",
       "week": {
         "weekStart": "2026-12-07",
         "completedByDay": [
@@ -136,7 +136,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "aqing",
@@ -164,7 +164,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 12
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "ashu",
@@ -191,7 +191,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "adai",
@@ -218,7 +218,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "fund",
@@ -246,7 +246,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 6
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "shixiong",
@@ -273,7 +273,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     },
     {
       "id": "hongzai",
@@ -300,7 +300,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T09:25:00+08:00"
+      "updated_at": "2026-12-09T14:25:00+08:00"
     }
   ]
 }
