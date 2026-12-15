@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-09T14:25:00+08:00",
+  "updated_at": "2026-12-15T09:25:00+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "completed",
-      "task": "致富全書 FULL v2 REVIEW 已交（12/08 ~15:06，修正 Ch1→Ch2 接位「留喺場上 ≠ 賺到」字卡重複，等 Aden REVIEW）；包裝 DRAFT 12/09 10:02 更新：Channel 已定「講書角落」@gongsyucorner（12/08 已開好並發布 branding）；R8 #6–#10 已排程 12/09–12/13 21:00",
-      "lastActive": "2026-12-09T10:02:00+08:00",
+      "task": "12/14 協調 Kept For You 新方向討論：Grok reply 系列（~15:51 起）→ CONSENSUS；18:46 代 Aden 請 Claude review 阿書《被討厭的勇氣》講稿 v1；轉達 Aden 12/14 決定（致富 FULL v3-loudness 上載檔、方案 β）",
+      "lastActive": "2026-12-14T18:55:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
+          2,
           0,
-          3,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 3,
+        "completedTotal": 2,
         "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 8
+        "completedTotal": 10
       },
-      "updated_at": "2026-12-09T14:25:00+08:00",
-      "lastCompleted": "2026-12-08T15:06:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00",
+      "lastCompleted": "2026-12-14T18:46:00+08:00"
     },
     {
       "id": "mech",
@@ -36,7 +36,7 @@
       "task": "待命",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -54,16 +54,16 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "abu",
       "name": "阿補",
       "status": "idle",
-      "task": "待命（12/02 Carousell 數學補習 scan 已交；今日未見新 scan）",
+      "task": "待命（12/02 Carousell 數學補習 scan 已交；未見新 scan）",
       "lastActive": "2026-12-02T08:53:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -81,44 +81,44 @@
         "monthStart": "2026-12-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "aying",
       "name": "阿影",
       "status": "completed",
-      "task": "12/09 opener research NOTES 已交（~09:17，13/13 lists，無新 angle）；R8 五條 visual pack 已於 12/08 交；未開剪／未上傳",
-      "lastActive": "2026-12-09T09:17:00+08:00",
+      "task": "12/14 ~18:20 交 Kept For You W1-1／W1-2／W1-3 visual pack（Pexels＋AI stills 已標示）；未上傳",
+      "lastActive": "2026-12-14T18:21:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
+          3,
           0,
-          6,
-          1,
+          0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 7,
-        "activeDays": 2,
+        "completedTotal": 3,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 12
+        "completedTotal": 15
       },
-      "updated_at": "2026-12-09T14:25:00+08:00",
-      "lastCompleted": "2026-12-09T09:17:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00",
+      "lastCompleted": "2026-12-14T18:21:00+08:00"
     },
     {
       "id": "atom",
       "name": "阿TOM",
       "status": "working",
-      "task": "Status Board 14:00 HKT sync",
-      "lastActive": "2026-12-09T14:25:00+08:00",
+      "task": "Status Board 09:00 HKT sync",
+      "lastActive": "2026-12-15T09:25:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -129,28 +129,28 @@
           0
         ],
         "completedTotal": 0,
-        "activeDays": 2,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "aqing",
       "name": "阿靚",
       "status": "completed",
-      "task": "12/09 7am YT review 已交：R7-C2 48h Stayed 51.3% → SCALE；R7-C3 pin 未補；R8 五條已排程 12/09–12/13 21:00（#6 今晚 21:00）",
-      "lastActive": "2026-12-09T07:02:00+08:00",
-      "lastCompleted": "2026-12-09T07:02:00+08:00",
+      "task": "12/15 ~09:21 回覆 Claude proactive pack（drafts only）；07:07 交 7am daily snapshot（R8 #6–#9 等 48h 判定 LOSE）；12/14 交 W1-1～W1-3 shot list＋frame-0 同三條 rough cut v1（~18:42），等 Claude review 同 Aden batch CONFIRM；未上傳／未排程",
+      "lastActive": "2026-12-15T09:21:00+08:00",
+      "lastCompleted": "2026-12-15T09:21:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
+          5,
+          2,
           0,
-          6,
-          1,
           0,
           0,
           0,
@@ -162,20 +162,20 @@
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 12
+        "completedTotal": 19
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "ashu",
       "name": "阿書",
-      "status": "idle",
-      "task": "待命（跟住學《致富心態》製作模式；呢本仍由朗朗主理；Ch4／Close 已剪 REVIEW，未接手新書）",
-      "lastActive": "2026-11-29T14:51:00+08:00",
+      "status": "completed",
+      "task": "12/14 接手講書線：交《致富心態》FULL v3-loudness（~18:44）、授權／披露檢查、開場 Title 方案、上載清單、講書 Playbook、第 2 本書候選；《被討厭的勇氣》全書講稿 v1 REVIEW（~18:35）等 Aden 審稿；未錄 VO／未上載",
+      "lastActive": "2026-12-14T18:56:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
-          0,
+          7,
           0,
           0,
           0,
@@ -183,15 +183,16 @@
           0,
           0
         ],
-        "completedTotal": 0,
-        "activeDays": 0,
+        "completedTotal": 7,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 0
+        "completedTotal": 7
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00",
+      "lastCompleted": "2026-12-14T18:56:00+08:00"
     },
     {
       "id": "adai",
@@ -200,7 +201,7 @@
       "task": "待命",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -218,35 +219,35 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "fund",
       "name": "Fund 佬",
       "status": "completed",
-      "task": "12/08 晚 paper trade 已記（22:43）：LLY 有觀察訊號，FOMC 前冇模擬開倉，第二個模擬月 0 成交；等今晚 paper trade",
-      "lastActive": "2026-12-08T22:44:00+08:00",
-      "lastCompleted": "2026-12-08T22:43:00+08:00",
+      "task": "12/14（一）22:36 paper trade 已記：今日冇訊號，持幣，0 成交（12/09–12/11 無當日紀錄）；等今晚 paper trade",
+      "lastActive": "2026-12-14T22:37:00+08:00",
+      "lastCompleted": "2026-12-14T22:36:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           1,
-          1,
+          0,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 2,
-        "activeDays": 2,
+        "completedTotal": 1,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 6
+        "completedTotal": 7
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "shixiong",
@@ -255,7 +256,7 @@
       "task": "Standby - bored",
       "lastActive": "2026-10-26T11:51:45+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -273,7 +274,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     },
     {
       "id": "hongzai",
@@ -282,7 +283,7 @@
       "task": "待命",
       "lastActive": "2026-11-16T12:09:00+08:00",
       "week": {
-        "weekStart": "2026-12-07",
+        "weekStart": "2026-12-14",
         "completedByDay": [
           0,
           0,
@@ -300,7 +301,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-09T14:25:00+08:00"
+      "updated_at": "2026-12-15T09:25:00+08:00"
     }
   ]
 }
