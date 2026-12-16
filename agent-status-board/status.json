@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-15T09:25:00+08:00",
+  "updated_at": "2026-12-16T09:25:00+08:00",
   "agents": [
     {
       "id": "langlang",
       "name": "朗朗 - CEO",
       "status": "completed",
-      "task": "12/14 協調 Kept For You 新方向討論：Grok reply 系列（~15:51 起）→ CONSENSUS；18:46 代 Aden 請 Claude review 阿書《被討厭的勇氣》講稿 v1；轉達 Aden 12/14 決定（致富 FULL v3-loudness 上載檔、方案 β）",
-      "lastActive": "2026-12-14T18:55:00+08:00",
+      "task": "12/16 09:06 status sync：標記 I-09 投資共識 round 1 逾期；08:14 核實推廣 Short related video 已連去長片，pin 留言等 Aden；12/15 15:02 後上載講書角落推廣 Short（公開）；16:25／17:12／19:08 更新 dashboard status sync",
+      "lastActive": "2026-12-16T09:06:00+08:00",
       "week": {
         "weekStart": "2026-12-14",
         "completedByDay": [
           2,
-          0,
-          0,
+          1,
+          2,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 2,
-        "activeDays": 1,
+        "completedTotal": 5,
+        "activeDays": 3,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 10
+        "completedTotal": 13
       },
-      "updated_at": "2026-12-15T09:25:00+08:00",
-      "lastCompleted": "2026-12-14T18:46:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00",
+      "lastCompleted": "2026-12-16T09:06:00+08:00"
     },
     {
       "id": "mech",
@@ -54,7 +54,7 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00"
     },
     {
       "id": "abu",
@@ -81,74 +81,18 @@
         "monthStart": "2026-12-01",
         "completedTotal": 1
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00"
     },
     {
       "id": "aying",
       "name": "阿影",
-      "status": "completed",
-      "task": "12/14 ~18:20 交 Kept For You W1-1／W1-2／W1-3 visual pack（Pexels＋AI stills 已標示）；未上傳",
-      "lastActive": "2026-12-14T18:21:00+08:00",
+      "status": "working",
+      "task": "12/16 ~09:18 做緊 weekday opener research；12/15 ~09:27 交 opener research NOTES；~10:51 交《致富心態》封面 F 藍色無字插畫（G-09 done）",
+      "lastActive": "2026-12-16T09:20:00+08:00",
       "week": {
         "weekStart": "2026-12-14",
         "completedByDay": [
           3,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "completedTotal": 3,
-        "activeDays": 1,
-        "workingMinutes": 0
-      },
-      "month": {
-        "monthStart": "2026-12-01",
-        "completedTotal": 15
-      },
-      "updated_at": "2026-12-15T09:25:00+08:00",
-      "lastCompleted": "2026-12-14T18:21:00+08:00"
-    },
-    {
-      "id": "atom",
-      "name": "阿TOM",
-      "status": "working",
-      "task": "Status Board 09:00 HKT sync",
-      "lastActive": "2026-12-15T09:25:00+08:00",
-      "week": {
-        "weekStart": "2026-12-14",
-        "completedByDay": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "completedTotal": 0,
-        "activeDays": 1,
-        "workingMinutes": 0
-      },
-      "month": {
-        "monthStart": "2026-12-01",
-        "completedTotal": 0
-      },
-      "updated_at": "2026-12-15T09:25:00+08:00"
-    },
-    {
-      "id": "aqing",
-      "name": "阿靚",
-      "status": "completed",
-      "task": "12/15 ~09:21 回覆 Claude proactive pack（drafts only）；07:07 交 7am daily snapshot（R8 #6–#9 等 48h 判定 LOSE）；12/14 交 W1-1～W1-3 shot list＋frame-0 同三條 rough cut v1（~18:42），等 Claude review 同 Aden batch CONFIRM；未上傳／未排程",
-      "lastActive": "2026-12-15T09:21:00+08:00",
-      "lastCompleted": "2026-12-15T09:21:00+08:00",
-      "week": {
-        "weekStart": "2026-12-14",
-        "completedByDay": [
-          5,
           2,
           0,
           0,
@@ -156,50 +100,23 @@
           0,
           0
         ],
-        "completedTotal": 7,
-        "activeDays": 2,
+        "completedTotal": 5,
+        "activeDays": 3,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 19
+        "completedTotal": 17
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00",
+      "lastCompleted": "2026-12-15T10:51:00+08:00"
     },
     {
-      "id": "ashu",
-      "name": "阿書",
-      "status": "completed",
-      "task": "12/14 接手講書線：交《致富心態》FULL v3-loudness（~18:44）、授權／披露檢查、開場 Title 方案、上載清單、講書 Playbook、第 2 本書候選；《被討厭的勇氣》全書講稿 v1 REVIEW（~18:35）等 Aden 審稿；未錄 VO／未上載",
-      "lastActive": "2026-12-14T18:56:00+08:00",
-      "week": {
-        "weekStart": "2026-12-14",
-        "completedByDay": [
-          7,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "completedTotal": 7,
-        "activeDays": 1,
-        "workingMinutes": 0
-      },
-      "month": {
-        "monthStart": "2026-12-01",
-        "completedTotal": 7
-      },
-      "updated_at": "2026-12-15T09:25:00+08:00",
-      "lastCompleted": "2026-12-14T18:56:00+08:00"
-    },
-    {
-      "id": "adai",
-      "name": "阿呆",
-      "status": "idle",
-      "task": "待命",
-      "lastActive": "2026-10-26T11:51:45+08:00",
+      "id": "atom",
+      "name": "阿TOM",
+      "status": "working",
+      "task": "Status Board 09:00 HKT sync",
+      "lastActive": "2026-12-16T09:25:00+08:00",
       "week": {
         "weekStart": "2026-12-14",
         "completedByDay": [
@@ -212,42 +129,126 @@
           0
         ],
         "completedTotal": 0,
-        "activeDays": 0,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00"
     },
     {
-      "id": "fund",
-      "name": "Fund 佬",
+      "id": "aqing",
+      "name": "阿靚",
       "status": "completed",
-      "task": "12/14（一）22:36 paper trade 已記：今日冇訊號，持幣，0 成交（12/09–12/11 無當日紀錄）；等今晚 paper trade",
-      "lastActive": "2026-12-14T22:37:00+08:00",
-      "lastCompleted": "2026-12-14T22:36:00+08:00",
+      "task": "12/16 06:56 交 7am daily snapshot（Studio 403，R8-E3 #10 判定 pending）；12/15 交 W1 v2／W1-3 v3 rough cuts、action plan v2+v3、W1 三條排程＋改名 Kept For You、L3 簡介、清走預設描述／tags、review 推廣 Short；今晚 21:00 W1-1 出片置頂",
+      "lastActive": "2026-12-16T06:56:00+08:00",
+      "lastCompleted": "2026-12-16T06:56:00+08:00",
       "week": {
         "weekStart": "2026-12-14",
         "completedByDay": [
+          5,
+          8,
           1,
           0,
+          0,
+          0,
+          0
+        ],
+        "completedTotal": 14,
+        "activeDays": 3,
+        "workingMinutes": 0
+      },
+      "month": {
+        "monthStart": "2026-12-01",
+        "completedTotal": 26
+      },
+      "updated_at": "2026-12-16T09:25:00+08:00"
+    },
+    {
+      "id": "ashu",
+      "name": "阿書",
+      "status": "completed",
+      "task": "12/15 交《被討厭的勇氣》v4.2 定稿（G-07，等 Aden 批入畫面規劃）、推廣 Short v2b＋packaging v2c（G-06）、《致富心態》上載＋thumbnail（G-08）；16:15 交講書角落 dashboard status",
+      "lastActive": "2026-12-15T16:17:00+08:00",
+      "week": {
+        "weekStart": "2026-12-14",
+        "completedByDay": [
+          7,
+          3,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 1,
-        "activeDays": 1,
+        "completedTotal": 10,
+        "activeDays": 2,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 7
+        "completedTotal": 10
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00",
+      "lastCompleted": "2026-12-15T16:15:00+08:00"
+    },
+    {
+      "id": "adai",
+      "name": "阿呆",
+      "status": "completed",
+      "task": "12/16 08:05 交每日財經簡報 daily update；12/15 更新 watchlist max_weight 25%、GLTR 沽貨紀錄更正",
+      "lastActive": "2026-12-16T08:05:00+08:00",
+      "week": {
+        "weekStart": "2026-12-14",
+        "completedByDay": [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "completedTotal": 3,
+        "activeDays": 2,
+        "workingMinutes": 0
+      },
+      "month": {
+        "monthStart": "2026-12-01",
+        "completedTotal": 3
+      },
+      "updated_at": "2026-12-16T09:25:00+08:00",
+      "lastCompleted": "2026-12-16T08:05:00+08:00"
+    },
+    {
+      "id": "fund",
+      "name": "Fund 佬",
+      "status": "completed",
+      "task": "12/15（二）22:37 paper trade 已記：冇訊號，持幣，0 成交；17:15 更新 profile.md GLTR 成本；等今晚 paper trade",
+      "lastActive": "2026-12-15T22:37:00+08:00",
+      "lastCompleted": "2026-12-15T22:37:00+08:00",
+      "week": {
+        "weekStart": "2026-12-14",
+        "completedByDay": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "completedTotal": 3,
+        "activeDays": 2,
+        "workingMinutes": 0
+      },
+      "month": {
+        "monthStart": "2026-12-01",
+        "completedTotal": 9
+      },
+      "updated_at": "2026-12-16T09:25:00+08:00"
     },
     {
       "id": "shixiong",
@@ -274,34 +275,35 @@
         "monthStart": "2026-12-01",
         "completedTotal": 0
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00"
     },
     {
       "id": "hongzai",
       "name": "弘仔",
-      "status": "idle",
-      "task": "待命",
-      "lastActive": "2026-11-16T12:09:00+08:00",
+      "status": "completed",
+      "task": "12/15 18:56 交 DSE 2027 溫習計劃 round-1 reply（覆 Claude 7 點）＋開 progress.json（M-03）；等 Aden 答溫習時間、目標、診斷卷",
+      "lastActive": "2026-12-15T18:56:00+08:00",
       "week": {
         "weekStart": "2026-12-14",
         "completedByDay": [
           0,
-          0,
+          2,
           0,
           0,
           0,
           0,
           0
         ],
-        "completedTotal": 0,
-        "activeDays": 0,
+        "completedTotal": 2,
+        "activeDays": 1,
         "workingMinutes": 0
       },
       "month": {
         "monthStart": "2026-12-01",
-        "completedTotal": 0
+        "completedTotal": 2
       },
-      "updated_at": "2026-12-15T09:25:00+08:00"
+      "updated_at": "2026-12-16T09:25:00+08:00",
+      "lastCompleted": "2026-12-15T18:56:00+08:00"
     }
   ]
 }
